@@ -1,0 +1,161 @@
+[
+    {
+        "case_id": "CASE_TXN0022",
+        "summary": "Investigation completed. 2 possible explanation(s) identified.",
+        "possible_causes": [
+            "Transaction may have originated from an unfamiliar device.",
+            "Transaction may have originated from an unfamiliar location."
+        ],
+        "conclusion": "Human review is required."
+    },
+    {
+        "case_id": "CASE_TXN0037",
+        "summary": "Investigation completed. 2 possible explanation(s) identified.",
+        "possible_causes": [
+            "Transaction may have originated from an unfamiliar device.",
+            "Transaction may have originated from an unfamiliar location."
+        ],
+        "conclusion": "Human review is required."
+    },
+    {
+        "case_id": "CASE_TXN0014",
+        "summary": "Investigation completed. 2 possible explanation(s) identified.",
+        "possible_causes": [
+            "Transaction may have originated from an unfamiliar device.",
+            "Transaction may have originated from an unfamiliar location."
+        ],
+        "conclusion": "Human review is required."
+    },
+    {
+        "case_id": "CASE_TXN0024",
+        "summary": "Investigation completed. 2 possible explanation(s) identified.",
+        "possible_causes": [
+            "Transaction may have originated from an unfamiliar device.",
+            "Transaction may have originated from an unfamiliar location."
+        ],
+        "conclusion": "Human review is required."
+    },
+    {
+        "case_id": "CASE_TXN0071",
+        "summary": "Investigation completed. 2 possible explanation(s) identified.",
+        "possible_causes": [
+            "Transaction may have originated from an unfamiliar device.",
+            "Transaction occurred during late-night hours."
+        ],
+        "conclusion": "Human review is required."
+    },
+    {
+        "case_id": "CASE_TXN0075",
+        "summary": "Investigation completed. 2 possible explanation(s) identified.",
+        "possible_causes": [
+            "Transaction may have originated from an unfamiliar device.",
+            "Transaction occurred during late-night hours."
+        ],
+        "conclusion": "Human review is required."
+    },
+    {
+        "case_id": "CASE_TXN0051",
+        "summary": "Investigation completed. 1 possible explanation(s) identified.",
+        "possible_causes": [
+            "Transaction may have originated from an unfamiliar device."
+        ],
+        "conclusion": "Human review is required."
+    },
+    {
+        "case_id": "CASE_TXN0058",
+        "summary": "Investigation completed. 1 possible explanation(s) identified.",
+        "possible_causes": [
+            "Transaction may have originated from an unfamiliar device."
+        ],
+        "conclusion": "Human review is required."
+    },
+    {
+        "case_id": "CASE_TXN0038",
+        "summary": "Investigation completed. 1 possible explanation(s) identified.",
+        "possible_causes": [
+            "Transaction may have originated from an unfamiliar device."
+        ],
+        "conclusion": "Human review is required."
+    },
+    {
+        "case_id": "CASE_TXN0065",
+        "summary": "Investigation completed. 2 possible explanation(s) identified.",
+        "possible_causes": [
+            "Transaction may have originated from an unfamiliar location.",
+            "Transaction occurred during late-night hours."
+        ],
+        "conclusion": "Human review is required."
+    },
+    {
+        "case_id": "CASE_TXN0039",
+        "summary": "Investigation completed. 1 possible explanation(s) identified.",
+        "possible_causes": [
+            "Transaction may have originated from an unfamiliar device."
+        ],
+        "conclusion": "Human review is required."
+    },
+    {
+        "case_id": "CASE_TXN0086",
+        "summary": "Investigation completed. 1 possible explanation(s) identified.",
+        "possible_causes": [
+            "Transaction may have originated from an unfamiliar device."
+        ],
+        "conclusion": "Human review is required."
+    },
+    {
+        "case_id": "CASE_TXN0057",
+        "summary": "Investigation completed. 1 possible explanation(s) identified.",
+        "possible_causes": [
+            "Transaction may have originated from an unfamiliar device."
+        ],
+        "conclusion": "Human review is required."
+    },
+    {
+        "case_id": "CASE_TXN0096",
+        "summary": "Investigation completed. 1 possible explanation(s) identified.",
+        "possible_causes": [
+            "Transaction may have originated from an unfamiliar device."
+        ],
+        "conclusion": "Human review is required."
+    },
+    {
+        "case_id": "CASE_TXN0044",
+        "summary": "Investigation completed. 1 possible explanation(s) identified.",
+        "possible_causes": [
+            "No configured root-cause indicators were identified."
+        ],
+        "conclusion": "Human review is required."
+    },
+    {
+        "case_id": "CASE_TXN0025",
+        "summary": "Investigation completed. 1 possible explanation(s) identified.",
+        "possible_causes": [
+            "No configured root-cause indicators were identified."
+        ],
+        "conclusion": "Human review is required."
+    },
+    {
+        "case_id": "CASE_TXN0092",
+        "summary": "Investigation completed. 1 possible explanation(s) identified.",
+        "possible_causes": [
+            "No configured root-cause indicators were identified."
+        ],
+        "conclusion": "Human review is required."
+    },
+    {
+        "case_id": "CASE_TXN0056",
+        "summary": "Investigation completed. 1 possible explanation(s) identified.",
+        "possible_causes": [
+            "No configured root-cause indicators were identified."
+        ],
+        "conclusion": "Human review is required."
+    },
+    {
+        "case_id": "CASE_TXN0026",
+        "summary": "Investigation completed. 1 possible explanation(s) identified.",
+        "possible_causes": [
+            "No configured root-cause indicators were identified."
+        ],
+        "conclusion": "Human review is required."
+    }
+]

@@ -1,0 +1,1591 @@
+[
+    {
+        "case_id": "CASE_TXN0022",
+        "transaction_data": {
+            "transaction_id": "TXN0022",
+            "customer_id": "CUST101",
+            "merchant_id": "MERCH201",
+            "amount": 92916.95,
+            "transaction_type": "transfer",
+            "location": "Delhi",
+            "device_id": "DEV501",
+            "ip_address": "192.168.1.62",
+            "timestamp": "2026-12-01 14:30:00",
+            "is_flagged": 1,
+            "high_value_transaction": 0,
+            "transaction_hour": 14,
+            "late_night_transaction": 0,
+            "customer_transaction_count": 10,
+            "age": 60,
+            "account_type": "savings",
+            "account_age_months": 6,
+            "home_location": "Bangalore",
+            "merchant_category": "Electronics",
+            "merchant_location": "Delhi",
+            "merchant_age_months": 49,
+            "device_type": "Desktop",
+            "operating_system": "Android",
+            "customer_prior_transaction_count": 1,
+            "customer_previous_avg_amount": 82198.08,
+            "amount_vs_customer_avg": 1.1304029242532185,
+            "previous_device_uses": 0,
+            "new_device_for_customer": 1,
+            "previous_location_uses": 0,
+            "new_location_for_customer": 1,
+            "merchant_unique_customer_count": 8,
+            "has_customer_history": 1,
+            "case_id": "CASE_TXN0022",
+            "case_status": "pending",
+            "alert_reason": "synthetic_review_flag",
+            "investigation_result": "not_investigated",
+            "new_device_after_history": 1,
+            "new_location_after_history": 1,
+            "triage_score": 3,
+            "triage_reasons": "New device compared with customer history; New location compared with customer history"
+        },
+        "risk_data": {
+            "transaction_id": "TXN0022",
+            "triage_score": 3,
+            "triage_reasons": "New device compared with customer history; New location compared with customer history",
+            "high_value": 0,
+            "late_night": 0,
+            "new_device": 1,
+            "new_location": 1
+        },
+        "investigation": {
+            "record": {
+                "case_id": "CASE_TXN0022",
+                "transaction_id": "TXN0022",
+                "customer_id": "CUST101",
+                "triage_score": 3,
+                "triage_reasons": "New device compared with customer history; New location compared with customer history",
+                "evidence_count": 2,
+                "evidence": [
+                    {
+                        "type": "new_device",
+                        "description": "This device was not observed in the customer's earlier transactions.",
+                        "observed_value": "DEV501"
+                    },
+                    {
+                        "type": "new_location",
+                        "description": "This location was not observed in the customer's earlier transactions.",
+                        "observed_value": "Delhi"
+                    }
+                ]
+            },
+            "verification": {
+                "valid": true,
+                "errors": []
+            },
+            "root_cause": {
+                "case_id": "CASE_TXN0022",
+                "possible_causes": [
+                    "Transaction may have originated from an unfamiliar device.",
+                    "Transaction may have originated from an unfamiliar location."
+                ],
+                "conclusion": "Possible explanations only; further investigation is required."
+            },
+            "status": "completed"
+        }
+    },
+    {
+        "case_id": "CASE_TXN0037",
+        "transaction_data": {
+            "transaction_id": "TXN0037",
+            "customer_id": "CUST101",
+            "merchant_id": "MERCH201",
+            "amount": 58459.34,
+            "transaction_type": "refund",
+            "location": "Pune",
+            "device_id": "DEV503",
+            "ip_address": "192.168.1.15",
+            "timestamp": "2026-12-01 18:15:00",
+            "is_flagged": 1,
+            "high_value_transaction": 0,
+            "transaction_hour": 18,
+            "late_night_transaction": 0,
+            "customer_transaction_count": 10,
+            "age": 60,
+            "account_type": "savings",
+            "account_age_months": 6,
+            "home_location": "Bangalore",
+            "merchant_category": "Electronics",
+            "merchant_location": "Delhi",
+            "merchant_age_months": 49,
+            "device_type": "Tablet",
+            "operating_system": "iOS",
+            "customer_prior_transaction_count": 2,
+            "customer_previous_avg_amount": 87557.515,
+            "amount_vs_customer_avg": 0.6676678752246452,
+            "previous_device_uses": 0,
+            "new_device_for_customer": 1,
+            "previous_location_uses": 0,
+            "new_location_for_customer": 1,
+            "merchant_unique_customer_count": 8,
+            "has_customer_history": 1,
+            "case_id": "CASE_TXN0037",
+            "case_status": "pending",
+            "alert_reason": "synthetic_review_flag",
+            "investigation_result": "not_investigated",
+            "new_device_after_history": 1,
+            "new_location_after_history": 1,
+            "triage_score": 3,
+            "triage_reasons": "New device compared with customer history; New location compared with customer history"
+        },
+        "risk_data": {
+            "transaction_id": "TXN0037",
+            "triage_score": 3,
+            "triage_reasons": "New device compared with customer history; New location compared with customer history",
+            "high_value": 0,
+            "late_night": 0,
+            "new_device": 1,
+            "new_location": 1
+        },
+        "investigation": {
+            "record": {
+                "case_id": "CASE_TXN0037",
+                "transaction_id": "TXN0037",
+                "customer_id": "CUST101",
+                "triage_score": 3,
+                "triage_reasons": "New device compared with customer history; New location compared with customer history",
+                "evidence_count": 2,
+                "evidence": [
+                    {
+                        "type": "new_device",
+                        "description": "This device was not observed in the customer's earlier transactions.",
+                        "observed_value": "DEV503"
+                    },
+                    {
+                        "type": "new_location",
+                        "description": "This location was not observed in the customer's earlier transactions.",
+                        "observed_value": "Pune"
+                    }
+                ]
+            },
+            "verification": {
+                "valid": true,
+                "errors": []
+            },
+            "root_cause": {
+                "case_id": "CASE_TXN0037",
+                "possible_causes": [
+                    "Transaction may have originated from an unfamiliar device.",
+                    "Transaction may have originated from an unfamiliar location."
+                ],
+                "conclusion": "Possible explanations only; further investigation is required."
+            },
+            "status": "completed"
+        }
+    },
+    {
+        "case_id": "CASE_TXN0014",
+        "transaction_data": {
+            "transaction_id": "TXN0014",
+            "customer_id": "CUST103",
+            "merchant_id": "MERCH202",
+            "amount": 74524.4,
+            "transaction_type": "refund",
+            "location": "Bangalore",
+            "device_id": "DEV510",
+            "ip_address": "192.168.1.110",
+            "timestamp": "2026-12-01 12:30:00",
+            "is_flagged": 1,
+            "high_value_transaction": 0,
+            "transaction_hour": 12,
+            "late_night_transaction": 0,
+            "customer_transaction_count": 9,
+            "age": 63,
+            "account_type": "digital",
+            "account_age_months": 117,
+            "home_location": "Pune",
+            "merchant_category": "Retail",
+            "merchant_location": "Mumbai",
+            "merchant_age_months": 54,
+            "device_type": "Desktop",
+            "operating_system": "iOS",
+            "customer_prior_transaction_count": 1,
+            "customer_previous_avg_amount": 95725.59,
+            "amount_vs_customer_avg": 0.7785211874901998,
+            "previous_device_uses": 0,
+            "new_device_for_customer": 1,
+            "previous_location_uses": 0,
+            "new_location_for_customer": 1,
+            "merchant_unique_customer_count": 9,
+            "has_customer_history": 1,
+            "case_id": "CASE_TXN0014",
+            "case_status": "pending",
+            "alert_reason": "synthetic_review_flag",
+            "investigation_result": "not_investigated",
+            "new_device_after_history": 1,
+            "new_location_after_history": 1,
+            "triage_score": 3,
+            "triage_reasons": "New device compared with customer history; New location compared with customer history"
+        },
+        "risk_data": {
+            "transaction_id": "TXN0014",
+            "triage_score": 3,
+            "triage_reasons": "New device compared with customer history; New location compared with customer history",
+            "high_value": 0,
+            "late_night": 0,
+            "new_device": 1,
+            "new_location": 1
+        },
+        "investigation": {
+            "record": {
+                "case_id": "CASE_TXN0014",
+                "transaction_id": "TXN0014",
+                "customer_id": "CUST103",
+                "triage_score": 3,
+                "triage_reasons": "New device compared with customer history; New location compared with customer history",
+                "evidence_count": 2,
+                "evidence": [
+                    {
+                        "type": "new_device",
+                        "description": "This device was not observed in the customer's earlier transactions.",
+                        "observed_value": "DEV510"
+                    },
+                    {
+                        "type": "new_location",
+                        "description": "This location was not observed in the customer's earlier transactions.",
+                        "observed_value": "Bangalore"
+                    }
+                ]
+            },
+            "verification": {
+                "valid": true,
+                "errors": []
+            },
+            "root_cause": {
+                "case_id": "CASE_TXN0014",
+                "possible_causes": [
+                    "Transaction may have originated from an unfamiliar device.",
+                    "Transaction may have originated from an unfamiliar location."
+                ],
+                "conclusion": "Possible explanations only; further investigation is required."
+            },
+            "status": "completed"
+        }
+    },
+    {
+        "case_id": "CASE_TXN0024",
+        "transaction_data": {
+            "transaction_id": "TXN0024",
+            "customer_id": "CUST109",
+            "merchant_id": "MERCH202",
+            "amount": 26579.16,
+            "transaction_type": "refund",
+            "location": "Hyderabad",
+            "device_id": "DEV504",
+            "ip_address": "192.168.1.238",
+            "timestamp": "2026-12-01 15:00:00",
+            "is_flagged": 1,
+            "high_value_transaction": 0,
+            "transaction_hour": 15,
+            "late_night_transaction": 0,
+            "customer_transaction_count": 11,
+            "age": 37,
+            "account_type": "savings",
+            "account_age_months": 100,
+            "home_location": "Delhi",
+            "merchant_category": "Retail",
+            "merchant_location": "Mumbai",
+            "merchant_age_months": 54,
+            "device_type": "Tablet",
+            "operating_system": "Windows",
+            "customer_prior_transaction_count": 3,
+            "customer_previous_avg_amount": 49635.31666666667,
+            "amount_vs_customer_avg": 0.5354888773752828,
+            "previous_device_uses": 0,
+            "new_device_for_customer": 1,
+            "previous_location_uses": 0,
+            "new_location_for_customer": 1,
+            "merchant_unique_customer_count": 9,
+            "has_customer_history": 1,
+            "case_id": "CASE_TXN0024",
+            "case_status": "pending",
+            "alert_reason": "synthetic_review_flag",
+            "investigation_result": "not_investigated",
+            "new_device_after_history": 1,
+            "new_location_after_history": 1,
+            "triage_score": 3,
+            "triage_reasons": "New device compared with customer history; New location compared with customer history"
+        },
+        "risk_data": {
+            "transaction_id": "TXN0024",
+            "triage_score": 3,
+            "triage_reasons": "New device compared with customer history; New location compared with customer history",
+            "high_value": 0,
+            "late_night": 0,
+            "new_device": 1,
+            "new_location": 1
+        },
+        "investigation": {
+            "record": {
+                "case_id": "CASE_TXN0024",
+                "transaction_id": "TXN0024",
+                "customer_id": "CUST109",
+                "triage_score": 3,
+                "triage_reasons": "New device compared with customer history; New location compared with customer history",
+                "evidence_count": 2,
+                "evidence": [
+                    {
+                        "type": "new_device",
+                        "description": "This device was not observed in the customer's earlier transactions.",
+                        "observed_value": "DEV504"
+                    },
+                    {
+                        "type": "new_location",
+                        "description": "This location was not observed in the customer's earlier transactions.",
+                        "observed_value": "Hyderabad"
+                    }
+                ]
+            },
+            "verification": {
+                "valid": true,
+                "errors": []
+            },
+            "root_cause": {
+                "case_id": "CASE_TXN0024",
+                "possible_causes": [
+                    "Transaction may have originated from an unfamiliar device.",
+                    "Transaction may have originated from an unfamiliar location."
+                ],
+                "conclusion": "Possible explanations only; further investigation is required."
+            },
+            "status": "completed"
+        }
+    },
+    {
+        "case_id": "CASE_TXN0071",
+        "transaction_data": {
+            "transaction_id": "TXN0071",
+            "customer_id": "CUST109",
+            "merchant_id": "MERCH205",
+            "amount": 59585.69,
+            "transaction_type": "transfer",
+            "location": "Pune",
+            "device_id": "DEV509",
+            "ip_address": "192.168.1.110",
+            "timestamp": "2026-12-02 02:45:00",
+            "is_flagged": 1,
+            "high_value_transaction": 0,
+            "transaction_hour": 2,
+            "late_night_transaction": 1,
+            "customer_transaction_count": 11,
+            "age": 37,
+            "account_type": "savings",
+            "account_age_months": 100,
+            "home_location": "Delhi",
+            "merchant_category": "Food",
+            "merchant_location": "Pune",
+            "merchant_age_months": 21,
+            "device_type": "Desktop",
+            "operating_system": "iOS",
+            "customer_prior_transaction_count": 9,
+            "customer_previous_avg_amount": 52465.68,
+            "amount_vs_customer_avg": 1.1357079523223563,
+            "previous_device_uses": 0,
+            "new_device_for_customer": 1,
+            "previous_location_uses": 2,
+            "new_location_for_customer": 0,
+            "merchant_unique_customer_count": 9,
+            "has_customer_history": 1,
+            "case_id": "CASE_TXN0071",
+            "case_status": "pending",
+            "alert_reason": "synthetic_review_flag",
+            "investigation_result": "not_investigated",
+            "new_device_after_history": 1,
+            "new_location_after_history": 0,
+            "triage_score": 3,
+            "triage_reasons": "New device compared with customer history; Late-night transaction"
+        },
+        "risk_data": {
+            "transaction_id": "TXN0071",
+            "triage_score": 3,
+            "triage_reasons": "New device compared with customer history; Late-night transaction",
+            "high_value": 0,
+            "late_night": 1,
+            "new_device": 1,
+            "new_location": 0
+        },
+        "investigation": {
+            "record": {
+                "case_id": "CASE_TXN0071",
+                "transaction_id": "TXN0071",
+                "customer_id": "CUST109",
+                "triage_score": 3,
+                "triage_reasons": "New device compared with customer history; Late-night transaction",
+                "evidence_count": 2,
+                "evidence": [
+                    {
+                        "type": "new_device",
+                        "description": "This device was not observed in the customer's earlier transactions.",
+                        "observed_value": "DEV509"
+                    },
+                    {
+                        "type": "late_night_activity",
+                        "description": "Transaction occurred between midnight and 5 AM.",
+                        "observed_value": 2
+                    }
+                ]
+            },
+            "verification": {
+                "valid": true,
+                "errors": []
+            },
+            "root_cause": {
+                "case_id": "CASE_TXN0071",
+                "possible_causes": [
+                    "Transaction may have originated from an unfamiliar device.",
+                    "Transaction occurred during late-night hours."
+                ],
+                "conclusion": "Possible explanations only; further investigation is required."
+            },
+            "status": "completed"
+        }
+    },
+    {
+        "case_id": "CASE_TXN0075",
+        "transaction_data": {
+            "transaction_id": "TXN0075",
+            "customer_id": "CUST107",
+            "merchant_id": "MERCH202",
+            "amount": 70671.27,
+            "transaction_type": "payment",
+            "location": "Hyderabad",
+            "device_id": "DEV507",
+            "ip_address": "192.168.1.85",
+            "timestamp": "2026-12-02 03:45:00",
+            "is_flagged": 1,
+            "high_value_transaction": 0,
+            "transaction_hour": 3,
+            "late_night_transaction": 1,
+            "customer_transaction_count": 11,
+            "age": 32,
+            "account_type": "digital",
+            "account_age_months": 86,
+            "home_location": "Pune",
+            "merchant_category": "Retail",
+            "merchant_location": "Mumbai",
+            "merchant_age_months": 54,
+            "device_type": "Desktop",
+            "operating_system": "Android",
+            "customer_prior_transaction_count": 9,
+            "customer_previous_avg_amount": 56852.91333333334,
+            "amount_vs_customer_avg": 1.2430545042722525,
+            "previous_device_uses": 0,
+            "new_device_for_customer": 1,
+            "previous_location_uses": 1,
+            "new_location_for_customer": 0,
+            "merchant_unique_customer_count": 9,
+            "has_customer_history": 1,
+            "case_id": "CASE_TXN0075",
+            "case_status": "pending",
+            "alert_reason": "synthetic_review_flag",
+            "investigation_result": "not_investigated",
+            "new_device_after_history": 1,
+            "new_location_after_history": 0,
+            "triage_score": 3,
+            "triage_reasons": "New device compared with customer history; Late-night transaction"
+        },
+        "risk_data": {
+            "transaction_id": "TXN0075",
+            "triage_score": 3,
+            "triage_reasons": "New device compared with customer history; Late-night transaction",
+            "high_value": 0,
+            "late_night": 1,
+            "new_device": 1,
+            "new_location": 0
+        },
+        "investigation": {
+            "record": {
+                "case_id": "CASE_TXN0075",
+                "transaction_id": "TXN0075",
+                "customer_id": "CUST107",
+                "triage_score": 3,
+                "triage_reasons": "New device compared with customer history; Late-night transaction",
+                "evidence_count": 2,
+                "evidence": [
+                    {
+                        "type": "new_device",
+                        "description": "This device was not observed in the customer's earlier transactions.",
+                        "observed_value": "DEV507"
+                    },
+                    {
+                        "type": "late_night_activity",
+                        "description": "Transaction occurred between midnight and 5 AM.",
+                        "observed_value": 3
+                    }
+                ]
+            },
+            "verification": {
+                "valid": true,
+                "errors": []
+            },
+            "root_cause": {
+                "case_id": "CASE_TXN0075",
+                "possible_causes": [
+                    "Transaction may have originated from an unfamiliar device.",
+                    "Transaction occurred during late-night hours."
+                ],
+                "conclusion": "Possible explanations only; further investigation is required."
+            },
+            "status": "completed"
+        }
+    },
+    {
+        "case_id": "CASE_TXN0051",
+        "transaction_data": {
+            "transaction_id": "TXN0051",
+            "customer_id": "CUST101",
+            "merchant_id": "MERCH203",
+            "amount": 21086.65,
+            "transaction_type": "payment",
+            "location": "Mumbai",
+            "device_id": "DEV506",
+            "ip_address": "192.168.1.200",
+            "timestamp": "2026-12-01 21:45:00",
+            "is_flagged": 1,
+            "high_value_transaction": 0,
+            "transaction_hour": 21,
+            "late_night_transaction": 0,
+            "customer_transaction_count": 10,
+            "age": 60,
+            "account_type": "savings",
+            "account_age_months": 6,
+            "home_location": "Bangalore",
+            "merchant_category": "Retail",
+            "merchant_location": "Bangalore",
+            "merchant_age_months": 50,
+            "device_type": "Mobile",
+            "operating_system": "Windows",
+            "customer_prior_transaction_count": 5,
+            "customer_previous_avg_amount": 65147.224,
+            "amount_vs_customer_avg": 0.32367687685357094,
+            "previous_device_uses": 0,
+            "new_device_for_customer": 1,
+            "previous_location_uses": 2,
+            "new_location_for_customer": 0,
+            "merchant_unique_customer_count": 9,
+            "has_customer_history": 1,
+            "case_id": "CASE_TXN0051",
+            "case_status": "pending",
+            "alert_reason": "synthetic_review_flag",
+            "investigation_result": "not_investigated",
+            "new_device_after_history": 1,
+            "new_location_after_history": 0,
+            "triage_score": 2,
+            "triage_reasons": "New device compared with customer history"
+        },
+        "risk_data": {
+            "transaction_id": "TXN0051",
+            "triage_score": 2,
+            "triage_reasons": "New device compared with customer history",
+            "high_value": 0,
+            "late_night": 0,
+            "new_device": 1,
+            "new_location": 0
+        },
+        "investigation": {
+            "record": {
+                "case_id": "CASE_TXN0051",
+                "transaction_id": "TXN0051",
+                "customer_id": "CUST101",
+                "triage_score": 2,
+                "triage_reasons": "New device compared with customer history",
+                "evidence_count": 1,
+                "evidence": [
+                    {
+                        "type": "new_device",
+                        "description": "This device was not observed in the customer's earlier transactions.",
+                        "observed_value": "DEV506"
+                    }
+                ]
+            },
+            "verification": {
+                "valid": true,
+                "errors": []
+            },
+            "root_cause": {
+                "case_id": "CASE_TXN0051",
+                "possible_causes": [
+                    "Transaction may have originated from an unfamiliar device."
+                ],
+                "conclusion": "Possible explanations only; further investigation is required."
+            },
+            "status": "completed"
+        }
+    },
+    {
+        "case_id": "CASE_TXN0058",
+        "transaction_data": {
+            "transaction_id": "TXN0058",
+            "customer_id": "CUST105",
+            "merchant_id": "MERCH201",
+            "amount": 10929.41,
+            "transaction_type": "transfer",
+            "location": "Bangalore",
+            "device_id": "DEV506",
+            "ip_address": "192.168.1.112",
+            "timestamp": "2026-12-01 23:30:00",
+            "is_flagged": 1,
+            "high_value_transaction": 0,
+            "transaction_hour": 23,
+            "late_night_transaction": 0,
+            "customer_transaction_count": 8,
+            "age": 21,
+            "account_type": "savings",
+            "account_age_months": 30,
+            "home_location": "Delhi",
+            "merchant_category": "Electronics",
+            "merchant_location": "Delhi",
+            "merchant_age_months": 49,
+            "device_type": "Mobile",
+            "operating_system": "Windows",
+            "customer_prior_transaction_count": 4,
+            "customer_previous_avg_amount": 46719.2175,
+            "amount_vs_customer_avg": 0.23393820754810374,
+            "previous_device_uses": 0,
+            "new_device_for_customer": 1,
+            "previous_location_uses": 1,
+            "new_location_for_customer": 0,
+            "merchant_unique_customer_count": 8,
+            "has_customer_history": 1,
+            "case_id": "CASE_TXN0058",
+            "case_status": "pending",
+            "alert_reason": "synthetic_review_flag",
+            "investigation_result": "not_investigated",
+            "new_device_after_history": 1,
+            "new_location_after_history": 0,
+            "triage_score": 2,
+            "triage_reasons": "New device compared with customer history"
+        },
+        "risk_data": {
+            "transaction_id": "TXN0058",
+            "triage_score": 2,
+            "triage_reasons": "New device compared with customer history",
+            "high_value": 0,
+            "late_night": 0,
+            "new_device": 1,
+            "new_location": 0
+        },
+        "investigation": {
+            "record": {
+                "case_id": "CASE_TXN0058",
+                "transaction_id": "TXN0058",
+                "customer_id": "CUST105",
+                "triage_score": 2,
+                "triage_reasons": "New device compared with customer history",
+                "evidence_count": 1,
+                "evidence": [
+                    {
+                        "type": "new_device",
+                        "description": "This device was not observed in the customer's earlier transactions.",
+                        "observed_value": "DEV506"
+                    }
+                ]
+            },
+            "verification": {
+                "valid": true,
+                "errors": []
+            },
+            "root_cause": {
+                "case_id": "CASE_TXN0058",
+                "possible_causes": [
+                    "Transaction may have originated from an unfamiliar device."
+                ],
+                "conclusion": "Possible explanations only; further investigation is required."
+            },
+            "status": "completed"
+        }
+    },
+    {
+        "case_id": "CASE_TXN0038",
+        "transaction_data": {
+            "transaction_id": "TXN0038",
+            "customer_id": "CUST102",
+            "merchant_id": "MERCH202",
+            "amount": 6945.28,
+            "transaction_type": "payment",
+            "location": "Delhi",
+            "device_id": "DEV507",
+            "ip_address": "192.168.1.31",
+            "timestamp": "2026-12-01 18:30:00",
+            "is_flagged": 1,
+            "high_value_transaction": 0,
+            "transaction_hour": 18,
+            "late_night_transaction": 0,
+            "customer_transaction_count": 13,
+            "age": 35,
+            "account_type": "savings",
+            "account_age_months": 20,
+            "home_location": "Mumbai",
+            "merchant_category": "Retail",
+            "merchant_location": "Mumbai",
+            "merchant_age_months": 54,
+            "device_type": "Desktop",
+            "operating_system": "Android",
+            "customer_prior_transaction_count": 6,
+            "customer_previous_avg_amount": 63473.621666666666,
+            "amount_vs_customer_avg": 0.10941994197957246,
+            "previous_device_uses": 0,
+            "new_device_for_customer": 1,
+            "previous_location_uses": 1,
+            "new_location_for_customer": 0,
+            "merchant_unique_customer_count": 9,
+            "has_customer_history": 1,
+            "case_id": "CASE_TXN0038",
+            "case_status": "pending",
+            "alert_reason": "synthetic_review_flag",
+            "investigation_result": "not_investigated",
+            "new_device_after_history": 1,
+            "new_location_after_history": 0,
+            "triage_score": 2,
+            "triage_reasons": "New device compared with customer history"
+        },
+        "risk_data": {
+            "transaction_id": "TXN0038",
+            "triage_score": 2,
+            "triage_reasons": "New device compared with customer history",
+            "high_value": 0,
+            "late_night": 0,
+            "new_device": 1,
+            "new_location": 0
+        },
+        "investigation": {
+            "record": {
+                "case_id": "CASE_TXN0038",
+                "transaction_id": "TXN0038",
+                "customer_id": "CUST102",
+                "triage_score": 2,
+                "triage_reasons": "New device compared with customer history",
+                "evidence_count": 1,
+                "evidence": [
+                    {
+                        "type": "new_device",
+                        "description": "This device was not observed in the customer's earlier transactions.",
+                        "observed_value": "DEV507"
+                    }
+                ]
+            },
+            "verification": {
+                "valid": true,
+                "errors": []
+            },
+            "root_cause": {
+                "case_id": "CASE_TXN0038",
+                "possible_causes": [
+                    "Transaction may have originated from an unfamiliar device."
+                ],
+                "conclusion": "Possible explanations only; further investigation is required."
+            },
+            "status": "completed"
+        }
+    },
+    {
+        "case_id": "CASE_TXN0065",
+        "transaction_data": {
+            "transaction_id": "TXN0065",
+            "customer_id": "CUST104",
+            "merchant_id": "MERCH205",
+            "amount": 47371.3,
+            "transaction_type": "refund",
+            "location": "Delhi",
+            "device_id": "DEV502",
+            "ip_address": "192.168.1.73",
+            "timestamp": "2026-12-02 01:15:00",
+            "is_flagged": 1,
+            "high_value_transaction": 0,
+            "transaction_hour": 1,
+            "late_night_transaction": 1,
+            "customer_transaction_count": 12,
+            "age": 25,
+            "account_type": "digital",
+            "account_age_months": 57,
+            "home_location": "Mumbai",
+            "merchant_category": "Food",
+            "merchant_location": "Pune",
+            "merchant_age_months": 21,
+            "device_type": "Tablet",
+            "operating_system": "iOS",
+            "customer_prior_transaction_count": 6,
+            "customer_previous_avg_amount": 56832.20333333333,
+            "amount_vs_customer_avg": 0.8335291827796459,
+            "previous_device_uses": 1,
+            "new_device_for_customer": 0,
+            "previous_location_uses": 0,
+            "new_location_for_customer": 1,
+            "merchant_unique_customer_count": 9,
+            "has_customer_history": 1,
+            "case_id": "CASE_TXN0065",
+            "case_status": "pending",
+            "alert_reason": "synthetic_review_flag",
+            "investigation_result": "not_investigated",
+            "new_device_after_history": 0,
+            "new_location_after_history": 1,
+            "triage_score": 2,
+            "triage_reasons": "New location compared with customer history; Late-night transaction"
+        },
+        "risk_data": {
+            "transaction_id": "TXN0065",
+            "triage_score": 2,
+            "triage_reasons": "New location compared with customer history; Late-night transaction",
+            "high_value": 0,
+            "late_night": 1,
+            "new_device": 0,
+            "new_location": 1
+        },
+        "investigation": {
+            "record": {
+                "case_id": "CASE_TXN0065",
+                "transaction_id": "TXN0065",
+                "customer_id": "CUST104",
+                "triage_score": 2,
+                "triage_reasons": "New location compared with customer history; Late-night transaction",
+                "evidence_count": 2,
+                "evidence": [
+                    {
+                        "type": "new_location",
+                        "description": "This location was not observed in the customer's earlier transactions.",
+                        "observed_value": "Delhi"
+                    },
+                    {
+                        "type": "late_night_activity",
+                        "description": "Transaction occurred between midnight and 5 AM.",
+                        "observed_value": 1
+                    }
+                ]
+            },
+            "verification": {
+                "valid": true,
+                "errors": []
+            },
+            "root_cause": {
+                "case_id": "CASE_TXN0065",
+                "possible_causes": [
+                    "Transaction may have originated from an unfamiliar location.",
+                    "Transaction occurred during late-night hours."
+                ],
+                "conclusion": "Possible explanations only; further investigation is required."
+            },
+            "status": "completed"
+        }
+    },
+    {
+        "case_id": "CASE_TXN0039",
+        "transaction_data": {
+            "transaction_id": "TXN0039",
+            "customer_id": "CUST104",
+            "merchant_id": "MERCH205",
+            "amount": 59492.46,
+            "transaction_type": "refund",
+            "location": "Mumbai",
+            "device_id": "DEV507",
+            "ip_address": "192.168.1.169",
+            "timestamp": "2026-12-01 18:45:00",
+            "is_flagged": 1,
+            "high_value_transaction": 0,
+            "transaction_hour": 18,
+            "late_night_transaction": 0,
+            "customer_transaction_count": 12,
+            "age": 25,
+            "account_type": "digital",
+            "account_age_months": 57,
+            "home_location": "Mumbai",
+            "merchant_category": "Food",
+            "merchant_location": "Pune",
+            "merchant_age_months": 21,
+            "device_type": "Desktop",
+            "operating_system": "Android",
+            "customer_prior_transaction_count": 3,
+            "customer_previous_avg_amount": 50771.03,
+            "amount_vs_customer_avg": 1.1717796546573902,
+            "previous_device_uses": 0,
+            "new_device_for_customer": 1,
+            "previous_location_uses": 1,
+            "new_location_for_customer": 0,
+            "merchant_unique_customer_count": 9,
+            "has_customer_history": 1,
+            "case_id": "CASE_TXN0039",
+            "case_status": "pending",
+            "alert_reason": "synthetic_review_flag",
+            "investigation_result": "not_investigated",
+            "new_device_after_history": 1,
+            "new_location_after_history": 0,
+            "triage_score": 2,
+            "triage_reasons": "New device compared with customer history"
+        },
+        "risk_data": {
+            "transaction_id": "TXN0039",
+            "triage_score": 2,
+            "triage_reasons": "New device compared with customer history",
+            "high_value": 0,
+            "late_night": 0,
+            "new_device": 1,
+            "new_location": 0
+        },
+        "investigation": {
+            "record": {
+                "case_id": "CASE_TXN0039",
+                "transaction_id": "TXN0039",
+                "customer_id": "CUST104",
+                "triage_score": 2,
+                "triage_reasons": "New device compared with customer history",
+                "evidence_count": 1,
+                "evidence": [
+                    {
+                        "type": "new_device",
+                        "description": "This device was not observed in the customer's earlier transactions.",
+                        "observed_value": "DEV507"
+                    }
+                ]
+            },
+            "verification": {
+                "valid": true,
+                "errors": []
+            },
+            "root_cause": {
+                "case_id": "CASE_TXN0039",
+                "possible_causes": [
+                    "Transaction may have originated from an unfamiliar device."
+                ],
+                "conclusion": "Possible explanations only; further investigation is required."
+            },
+            "status": "completed"
+        }
+    },
+    {
+        "case_id": "CASE_TXN0086",
+        "transaction_data": {
+            "transaction_id": "TXN0086",
+            "customer_id": "CUST110",
+            "merchant_id": "MERCH202",
+            "amount": 46556.89,
+            "transaction_type": "transfer",
+            "location": "Bangalore",
+            "device_id": "DEV503",
+            "ip_address": "192.168.1.156",
+            "timestamp": "2026-12-02 06:30:00",
+            "is_flagged": 1,
+            "high_value_transaction": 0,
+            "transaction_hour": 6,
+            "late_night_transaction": 0,
+            "customer_transaction_count": 9,
+            "age": 64,
+            "account_type": "current",
+            "account_age_months": 46,
+            "home_location": "Bangalore",
+            "merchant_category": "Retail",
+            "merchant_location": "Mumbai",
+            "merchant_age_months": 54,
+            "device_type": "Tablet",
+            "operating_system": "iOS",
+            "customer_prior_transaction_count": 7,
+            "customer_previous_avg_amount": 44338.72857142857,
+            "amount_vs_customer_avg": 1.0500276282166736,
+            "previous_device_uses": 0,
+            "new_device_for_customer": 1,
+            "previous_location_uses": 2,
+            "new_location_for_customer": 0,
+            "merchant_unique_customer_count": 9,
+            "has_customer_history": 1,
+            "case_id": "CASE_TXN0086",
+            "case_status": "pending",
+            "alert_reason": "synthetic_review_flag",
+            "investigation_result": "not_investigated",
+            "new_device_after_history": 1,
+            "new_location_after_history": 0,
+            "triage_score": 2,
+            "triage_reasons": "New device compared with customer history"
+        },
+        "risk_data": {
+            "transaction_id": "TXN0086",
+            "triage_score": 2,
+            "triage_reasons": "New device compared with customer history",
+            "high_value": 0,
+            "late_night": 0,
+            "new_device": 1,
+            "new_location": 0
+        },
+        "investigation": {
+            "record": {
+                "case_id": "CASE_TXN0086",
+                "transaction_id": "TXN0086",
+                "customer_id": "CUST110",
+                "triage_score": 2,
+                "triage_reasons": "New device compared with customer history",
+                "evidence_count": 1,
+                "evidence": [
+                    {
+                        "type": "new_device",
+                        "description": "This device was not observed in the customer's earlier transactions.",
+                        "observed_value": "DEV503"
+                    }
+                ]
+            },
+            "verification": {
+                "valid": true,
+                "errors": []
+            },
+            "root_cause": {
+                "case_id": "CASE_TXN0086",
+                "possible_causes": [
+                    "Transaction may have originated from an unfamiliar device."
+                ],
+                "conclusion": "Possible explanations only; further investigation is required."
+            },
+            "status": "completed"
+        }
+    },
+    {
+        "case_id": "CASE_TXN0057",
+        "transaction_data": {
+            "transaction_id": "TXN0057",
+            "customer_id": "CUST107",
+            "merchant_id": "MERCH205",
+            "amount": 33181.87,
+            "transaction_type": "payment",
+            "location": "Mumbai",
+            "device_id": "DEV505",
+            "ip_address": "192.168.1.46",
+            "timestamp": "2026-12-01 23:15:00",
+            "is_flagged": 1,
+            "high_value_transaction": 0,
+            "transaction_hour": 23,
+            "late_night_transaction": 0,
+            "customer_transaction_count": 11,
+            "age": 32,
+            "account_type": "digital",
+            "account_age_months": 86,
+            "home_location": "Pune",
+            "merchant_category": "Food",
+            "merchant_location": "Pune",
+            "merchant_age_months": 21,
+            "device_type": "Tablet",
+            "operating_system": "Android",
+            "customer_prior_transaction_count": 8,
+            "customer_previous_avg_amount": 59811.793750000004,
+            "amount_vs_customer_avg": 0.5547713572793492,
+            "previous_device_uses": 0,
+            "new_device_for_customer": 1,
+            "previous_location_uses": 1,
+            "new_location_for_customer": 0,
+            "merchant_unique_customer_count": 9,
+            "has_customer_history": 1,
+            "case_id": "CASE_TXN0057",
+            "case_status": "pending",
+            "alert_reason": "synthetic_review_flag",
+            "investigation_result": "not_investigated",
+            "new_device_after_history": 1,
+            "new_location_after_history": 0,
+            "triage_score": 2,
+            "triage_reasons": "New device compared with customer history"
+        },
+        "risk_data": {
+            "transaction_id": "TXN0057",
+            "triage_score": 2,
+            "triage_reasons": "New device compared with customer history",
+            "high_value": 0,
+            "late_night": 0,
+            "new_device": 1,
+            "new_location": 0
+        },
+        "investigation": {
+            "record": {
+                "case_id": "CASE_TXN0057",
+                "transaction_id": "TXN0057",
+                "customer_id": "CUST107",
+                "triage_score": 2,
+                "triage_reasons": "New device compared with customer history",
+                "evidence_count": 1,
+                "evidence": [
+                    {
+                        "type": "new_device",
+                        "description": "This device was not observed in the customer's earlier transactions.",
+                        "observed_value": "DEV505"
+                    }
+                ]
+            },
+            "verification": {
+                "valid": true,
+                "errors": []
+            },
+            "root_cause": {
+                "case_id": "CASE_TXN0057",
+                "possible_causes": [
+                    "Transaction may have originated from an unfamiliar device."
+                ],
+                "conclusion": "Possible explanations only; further investigation is required."
+            },
+            "status": "completed"
+        }
+    },
+    {
+        "case_id": "CASE_TXN0096",
+        "transaction_data": {
+            "transaction_id": "TXN0096",
+            "customer_id": "CUST105",
+            "merchant_id": "MERCH203",
+            "amount": 28037.88,
+            "transaction_type": "refund",
+            "location": "Bangalore",
+            "device_id": "DEV509",
+            "ip_address": "192.168.1.3",
+            "timestamp": "2026-12-02 09:00:00",
+            "is_flagged": 1,
+            "high_value_transaction": 0,
+            "transaction_hour": 9,
+            "late_night_transaction": 0,
+            "customer_transaction_count": 8,
+            "age": 21,
+            "account_type": "savings",
+            "account_age_months": 30,
+            "home_location": "Delhi",
+            "merchant_category": "Retail",
+            "merchant_location": "Bangalore",
+            "merchant_age_months": 50,
+            "device_type": "Desktop",
+            "operating_system": "iOS",
+            "customer_prior_transaction_count": 7,
+            "customer_previous_avg_amount": 41914.45285714285,
+            "amount_vs_customer_avg": 0.6689310748147325,
+            "previous_device_uses": 0,
+            "new_device_for_customer": 1,
+            "previous_location_uses": 3,
+            "new_location_for_customer": 0,
+            "merchant_unique_customer_count": 9,
+            "has_customer_history": 1,
+            "case_id": "CASE_TXN0096",
+            "case_status": "pending",
+            "alert_reason": "synthetic_review_flag",
+            "investigation_result": "not_investigated",
+            "new_device_after_history": 1,
+            "new_location_after_history": 0,
+            "triage_score": 2,
+            "triage_reasons": "New device compared with customer history"
+        },
+        "risk_data": {
+            "transaction_id": "TXN0096",
+            "triage_score": 2,
+            "triage_reasons": "New device compared with customer history",
+            "high_value": 0,
+            "late_night": 0,
+            "new_device": 1,
+            "new_location": 0
+        },
+        "investigation": {
+            "record": {
+                "case_id": "CASE_TXN0096",
+                "transaction_id": "TXN0096",
+                "customer_id": "CUST105",
+                "triage_score": 2,
+                "triage_reasons": "New device compared with customer history",
+                "evidence_count": 1,
+                "evidence": [
+                    {
+                        "type": "new_device",
+                        "description": "This device was not observed in the customer's earlier transactions.",
+                        "observed_value": "DEV509"
+                    }
+                ]
+            },
+            "verification": {
+                "valid": true,
+                "errors": []
+            },
+            "root_cause": {
+                "case_id": "CASE_TXN0096",
+                "possible_causes": [
+                    "Transaction may have originated from an unfamiliar device."
+                ],
+                "conclusion": "Possible explanations only; further investigation is required."
+            },
+            "status": "completed"
+        }
+    },
+    {
+        "case_id": "CASE_TXN0044",
+        "transaction_data": {
+            "transaction_id": "TXN0044",
+            "customer_id": "CUST103",
+            "merchant_id": "MERCH204",
+            "amount": 83391.12,
+            "transaction_type": "refund",
+            "location": "Bangalore",
+            "device_id": "DEV510",
+            "ip_address": "192.168.1.252",
+            "timestamp": "2026-12-01 20:00:00",
+            "is_flagged": 1,
+            "high_value_transaction": 0,
+            "transaction_hour": 20,
+            "late_night_transaction": 0,
+            "customer_transaction_count": 9,
+            "age": 63,
+            "account_type": "digital",
+            "account_age_months": 117,
+            "home_location": "Pune",
+            "merchant_category": "Entertainment",
+            "merchant_location": "Bangalore",
+            "merchant_age_months": 11,
+            "device_type": "Desktop",
+            "operating_system": "iOS",
+            "customer_prior_transaction_count": 4,
+            "customer_previous_avg_amount": 54247.685,
+            "amount_vs_customer_avg": 1.5372291001910956,
+            "previous_device_uses": 1,
+            "new_device_for_customer": 0,
+            "previous_location_uses": 2,
+            "new_location_for_customer": 0,
+            "merchant_unique_customer_count": 9,
+            "has_customer_history": 1,
+            "case_id": "CASE_TXN0044",
+            "case_status": "pending",
+            "alert_reason": "synthetic_review_flag",
+            "investigation_result": "not_investigated",
+            "new_device_after_history": 0,
+            "new_location_after_history": 0,
+            "triage_score": 0,
+            "triage_reasons": "No configured risk indicators detected"
+        },
+        "risk_data": {
+            "transaction_id": "TXN0044",
+            "triage_score": 0,
+            "triage_reasons": "No configured risk indicators detected",
+            "high_value": 0,
+            "late_night": 0,
+            "new_device": 0,
+            "new_location": 0
+        },
+        "investigation": {
+            "record": {
+                "case_id": "CASE_TXN0044",
+                "transaction_id": "TXN0044",
+                "customer_id": "CUST103",
+                "triage_score": 0,
+                "triage_reasons": "No configured risk indicators detected",
+                "evidence_count": 0,
+                "evidence": []
+            },
+            "verification": {
+                "valid": true,
+                "errors": []
+            },
+            "root_cause": {
+                "case_id": "CASE_TXN0044",
+                "possible_causes": [
+                    "No configured root-cause indicators were identified."
+                ],
+                "conclusion": "Possible explanations only; further investigation is required."
+            },
+            "status": "completed"
+        }
+    },
+    {
+        "case_id": "CASE_TXN0025",
+        "transaction_data": {
+            "transaction_id": "TXN0025",
+            "customer_id": "CUST104",
+            "merchant_id": "MERCH203",
+            "amount": 39959.33,
+            "transaction_type": "refund",
+            "location": "Bangalore",
+            "device_id": "DEV508",
+            "ip_address": "192.168.1.231",
+            "timestamp": "2026-12-01 15:15:00",
+            "is_flagged": 1,
+            "high_value_transaction": 0,
+            "transaction_hour": 15,
+            "late_night_transaction": 0,
+            "customer_transaction_count": 12,
+            "age": 25,
+            "account_type": "digital",
+            "account_age_months": 57,
+            "home_location": "Mumbai",
+            "merchant_category": "Retail",
+            "merchant_location": "Bangalore",
+            "merchant_age_months": 50,
+            "device_type": "Mobile",
+            "operating_system": "Android",
+            "customer_prior_transaction_count": 0,
+            "customer_previous_avg_amount": NaN,
+            "amount_vs_customer_avg": NaN,
+            "previous_device_uses": 0,
+            "new_device_for_customer": 1,
+            "previous_location_uses": 0,
+            "new_location_for_customer": 1,
+            "merchant_unique_customer_count": 9,
+            "has_customer_history": 0,
+            "case_id": "CASE_TXN0025",
+            "case_status": "pending",
+            "alert_reason": "synthetic_review_flag",
+            "investigation_result": "not_investigated",
+            "new_device_after_history": 0,
+            "new_location_after_history": 0,
+            "triage_score": 0,
+            "triage_reasons": "No configured risk indicators detected"
+        },
+        "risk_data": {
+            "transaction_id": "TXN0025",
+            "triage_score": 0,
+            "triage_reasons": "No configured risk indicators detected",
+            "high_value": 0,
+            "late_night": 0,
+            "new_device": 0,
+            "new_location": 0
+        },
+        "investigation": {
+            "record": {
+                "case_id": "CASE_TXN0025",
+                "transaction_id": "TXN0025",
+                "customer_id": "CUST104",
+                "triage_score": 0,
+                "triage_reasons": "No configured risk indicators detected",
+                "evidence_count": 0,
+                "evidence": []
+            },
+            "verification": {
+                "valid": true,
+                "errors": []
+            },
+            "root_cause": {
+                "case_id": "CASE_TXN0025",
+                "possible_causes": [
+                    "No configured root-cause indicators were identified."
+                ],
+                "conclusion": "Possible explanations only; further investigation is required."
+            },
+            "status": "completed"
+        }
+    },
+    {
+        "case_id": "CASE_TXN0092",
+        "transaction_data": {
+            "transaction_id": "TXN0092",
+            "customer_id": "CUST103",
+            "merchant_id": "MERCH204",
+            "amount": 17696.08,
+            "transaction_type": "refund",
+            "location": "Bangalore",
+            "device_id": "DEV510",
+            "ip_address": "192.168.1.207",
+            "timestamp": "2026-12-02 08:00:00",
+            "is_flagged": 1,
+            "high_value_transaction": 0,
+            "transaction_hour": 8,
+            "late_night_transaction": 0,
+            "customer_transaction_count": 9,
+            "age": 63,
+            "account_type": "digital",
+            "account_age_months": 117,
+            "home_location": "Pune",
+            "merchant_category": "Entertainment",
+            "merchant_location": "Bangalore",
+            "merchant_age_months": 11,
+            "device_type": "Desktop",
+            "operating_system": "iOS",
+            "customer_prior_transaction_count": 8,
+            "customer_previous_avg_amount": 51938.89625,
+            "amount_vs_customer_avg": 0.3407095891068344,
+            "previous_device_uses": 3,
+            "new_device_for_customer": 0,
+            "previous_location_uses": 3,
+            "new_location_for_customer": 0,
+            "merchant_unique_customer_count": 9,
+            "has_customer_history": 1,
+            "case_id": "CASE_TXN0092",
+            "case_status": "pending",
+            "alert_reason": "synthetic_review_flag",
+            "investigation_result": "not_investigated",
+            "new_device_after_history": 0,
+            "new_location_after_history": 0,
+            "triage_score": 0,
+            "triage_reasons": "No configured risk indicators detected"
+        },
+        "risk_data": {
+            "transaction_id": "TXN0092",
+            "triage_score": 0,
+            "triage_reasons": "No configured risk indicators detected",
+            "high_value": 0,
+            "late_night": 0,
+            "new_device": 0,
+            "new_location": 0
+        },
+        "investigation": {
+            "record": {
+                "case_id": "CASE_TXN0092",
+                "transaction_id": "TXN0092",
+                "customer_id": "CUST103",
+                "triage_score": 0,
+                "triage_reasons": "No configured risk indicators detected",
+                "evidence_count": 0,
+                "evidence": []
+            },
+            "verification": {
+                "valid": true,
+                "errors": []
+            },
+            "root_cause": {
+                "case_id": "CASE_TXN0092",
+                "possible_causes": [
+                    "No configured root-cause indicators were identified."
+                ],
+                "conclusion": "Possible explanations only; further investigation is required."
+            },
+            "status": "completed"
+        }
+    },
+    {
+        "case_id": "CASE_TXN0056",
+        "transaction_data": {
+            "transaction_id": "TXN0056",
+            "customer_id": "CUST107",
+            "merchant_id": "MERCH203",
+            "amount": 27932.45,
+            "transaction_type": "payment",
+            "location": "Bangalore",
+            "device_id": "DEV506",
+            "ip_address": "192.168.1.165",
+            "timestamp": "2026-12-01 23:00:00",
+            "is_flagged": 1,
+            "high_value_transaction": 0,
+            "transaction_hour": 23,
+            "late_night_transaction": 0,
+            "customer_transaction_count": 11,
+            "age": 32,
+            "account_type": "digital",
+            "account_age_months": 86,
+            "home_location": "Pune",
+            "merchant_category": "Retail",
+            "merchant_location": "Bangalore",
+            "merchant_age_months": 50,
+            "device_type": "Mobile",
+            "operating_system": "Windows",
+            "customer_prior_transaction_count": 7,
+            "customer_previous_avg_amount": 64365.985714285714,
+            "amount_vs_customer_avg": 0.43396290276652333,
+            "previous_device_uses": 2,
+            "new_device_for_customer": 0,
+            "previous_location_uses": 1,
+            "new_location_for_customer": 0,
+            "merchant_unique_customer_count": 9,
+            "has_customer_history": 1,
+            "case_id": "CASE_TXN0056",
+            "case_status": "pending",
+            "alert_reason": "synthetic_review_flag",
+            "investigation_result": "not_investigated",
+            "new_device_after_history": 0,
+            "new_location_after_history": 0,
+            "triage_score": 0,
+            "triage_reasons": "No configured risk indicators detected"
+        },
+        "risk_data": {
+            "transaction_id": "TXN0056",
+            "triage_score": 0,
+            "triage_reasons": "No configured risk indicators detected",
+            "high_value": 0,
+            "late_night": 0,
+            "new_device": 0,
+            "new_location": 0
+        },
+        "investigation": {
+            "record": {
+                "case_id": "CASE_TXN0056",
+                "transaction_id": "TXN0056",
+                "customer_id": "CUST107",
+                "triage_score": 0,
+                "triage_reasons": "No configured risk indicators detected",
+                "evidence_count": 0,
+                "evidence": []
+            },
+            "verification": {
+                "valid": true,
+                "errors": []
+            },
+            "root_cause": {
+                "case_id": "CASE_TXN0056",
+                "possible_causes": [
+                    "No configured root-cause indicators were identified."
+                ],
+                "conclusion": "Possible explanations only; further investigation is required."
+            },
+            "status": "completed"
+        }
+    },
+    {
+        "case_id": "CASE_TXN0026",
+        "transaction_data": {
+            "transaction_id": "TXN0026",
+            "customer_id": "CUST108",
+            "merchant_id": "MERCH201",
+            "amount": 24865.77,
+            "transaction_type": "payment",
+            "location": "Bangalore",
+            "device_id": "DEV501",
+            "ip_address": "192.168.1.151",
+            "timestamp": "2026-12-01 15:30:00",
+            "is_flagged": 1,
+            "high_value_transaction": 0,
+            "transaction_hour": 15,
+            "late_night_transaction": 0,
+            "customer_transaction_count": 6,
+            "age": 46,
+            "account_type": "savings",
+            "account_age_months": 60,
+            "home_location": "Pune",
+            "merchant_category": "Electronics",
+            "merchant_location": "Delhi",
+            "merchant_age_months": 49,
+            "device_type": "Desktop",
+            "operating_system": "Android",
+            "customer_prior_transaction_count": 0,
+            "customer_previous_avg_amount": NaN,
+            "amount_vs_customer_avg": NaN,
+            "previous_device_uses": 0,
+            "new_device_for_customer": 1,
+            "previous_location_uses": 0,
+            "new_location_for_customer": 1,
+            "merchant_unique_customer_count": 8,
+            "has_customer_history": 0,
+            "case_id": "CASE_TXN0026",
+            "case_status": "pending",
+            "alert_reason": "synthetic_review_flag",
+            "investigation_result": "not_investigated",
+            "new_device_after_history": 0,
+            "new_location_after_history": 0,
+            "triage_score": 0,
+            "triage_reasons": "No configured risk indicators detected"
+        },
+        "risk_data": {
+            "transaction_id": "TXN0026",
+            "triage_score": 0,
+            "triage_reasons": "No configured risk indicators detected",
+            "high_value": 0,
+            "late_night": 0,
+            "new_device": 0,
+            "new_location": 0
+        },
+        "investigation": {
+            "record": {
+                "case_id": "CASE_TXN0026",
+                "transaction_id": "TXN0026",
+                "customer_id": "CUST108",
+                "triage_score": 0,
+                "triage_reasons": "No configured risk indicators detected",
+                "evidence_count": 0,
+                "evidence": []
+            },
+            "verification": {
+                "valid": true,
+                "errors": []
+            },
+            "root_cause": {
+                "case_id": "CASE_TXN0026",
+                "possible_causes": [
+                    "No configured root-cause indicators were identified."
+                ],
+                "conclusion": "Possible explanations only; further investigation is required."
+            },
+            "status": "completed"
+        }
+    }
+]

@@ -1,0 +1,11 @@
+customer_id,age,account_type,account_age_months,home_location
+CUST101,60,savings,6,Bangalore
+CUST102,35,savings,20,Mumbai
+CUST103,63,digital,117,Pune
+CUST104,25,digital,57,Mumbai
+CUST105,21,savings,30,Delhi
+CUST106,52,digital,6,Pune
+CUST107,32,digital,86,Pune
+CUST108,46,savings,60,Pune
+CUST109,37,savings,100,Delhi
+CUST110,64,current,46,Bangalore

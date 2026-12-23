@@ -1,0 +1,11 @@
+device_id,device_type,operating_system
+DEV501,Desktop,Android
+DEV502,Tablet,iOS
+DEV503,Tablet,iOS
+DEV504,Tablet,Windows
+DEV505,Tablet,Android
+DEV506,Mobile,Windows
+DEV507,Desktop,Android
+DEV508,Mobile,Android
+DEV509,Desktop,iOS
+DEV510,Desktop,iOS

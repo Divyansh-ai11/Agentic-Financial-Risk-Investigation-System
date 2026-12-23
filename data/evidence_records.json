@@ -1,0 +1,292 @@
+[
+    {
+        "case_id": "CASE_TXN0022",
+        "transaction_id": "TXN0022",
+        "customer_id": "CUST101",
+        "triage_score": 3,
+        "triage_reasons": "New device compared with customer history; New location compared with customer history",
+        "evidence_count": 2,
+        "evidence": [
+            {
+                "type": "new_device",
+                "description": "This device was not observed in the customer's earlier transactions.",
+                "observed_value": "DEV501"
+            },
+            {
+                "type": "new_location",
+                "description": "This location was not observed in the customer's earlier transactions.",
+                "observed_value": "Delhi"
+            }
+        ]
+    },
+    {
+        "case_id": "CASE_TXN0037",
+        "transaction_id": "TXN0037",
+        "customer_id": "CUST101",
+        "triage_score": 3,
+        "triage_reasons": "New device compared with customer history; New location compared with customer history",
+        "evidence_count": 2,
+        "evidence": [
+            {
+                "type": "new_device",
+                "description": "This device was not observed in the customer's earlier transactions.",
+                "observed_value": "DEV503"
+            },
+            {
+                "type": "new_location",
+                "description": "This location was not observed in the customer's earlier transactions.",
+                "observed_value": "Pune"
+            }
+        ]
+    },
+    {
+        "case_id": "CASE_TXN0014",
+        "transaction_id": "TXN0014",
+        "customer_id": "CUST103",
+        "triage_score": 3,
+        "triage_reasons": "New device compared with customer history; New location compared with customer history",
+        "evidence_count": 2,
+        "evidence": [
+            {
+                "type": "new_device",
+                "description": "This device was not observed in the customer's earlier transactions.",
+                "observed_value": "DEV510"
+            },
+            {
+                "type": "new_location",
+                "description": "This location was not observed in the customer's earlier transactions.",
+                "observed_value": "Bangalore"
+            }
+        ]
+    },
+    {
+        "case_id": "CASE_TXN0024",
+        "transaction_id": "TXN0024",
+        "customer_id": "CUST109",
+        "triage_score": 3,
+        "triage_reasons": "New device compared with customer history; New location compared with customer history",
+        "evidence_count": 2,
+        "evidence": [
+            {
+                "type": "new_device",
+                "description": "This device was not observed in the customer's earlier transactions.",
+                "observed_value": "DEV504"
+            },
+            {
+                "type": "new_location",
+                "description": "This location was not observed in the customer's earlier transactions.",
+                "observed_value": "Hyderabad"
+            }
+        ]
+    },
+    {
+        "case_id": "CASE_TXN0071",
+        "transaction_id": "TXN0071",
+        "customer_id": "CUST109",
+        "triage_score": 3,
+        "triage_reasons": "New device compared with customer history; Late-night transaction",
+        "evidence_count": 2,
+        "evidence": [
+            {
+                "type": "new_device",
+                "description": "This device was not observed in the customer's earlier transactions.",
+                "observed_value": "DEV509"
+            },
+            {
+                "type": "late_night_activity",
+                "description": "Transaction occurred between midnight and 5 AM.",
+                "observed_value": 2
+            }
+        ]
+    },
+    {
+        "case_id": "CASE_TXN0075",
+        "transaction_id": "TXN0075",
+        "customer_id": "CUST107",
+        "triage_score": 3,
+        "triage_reasons": "New device compared with customer history; Late-night transaction",
+        "evidence_count": 2,
+        "evidence": [
+            {
+                "type": "new_device",
+                "description": "This device was not observed in the customer's earlier transactions.",
+                "observed_value": "DEV507"
+            },
+            {
+                "type": "late_night_activity",
+                "description": "Transaction occurred between midnight and 5 AM.",
+                "observed_value": 3
+            }
+        ]
+    },
+    {
+        "case_id": "CASE_TXN0051",
+        "transaction_id": "TXN0051",
+        "customer_id": "CUST101",
+        "triage_score": 2,
+        "triage_reasons": "New device compared with customer history",
+        "evidence_count": 1,
+        "evidence": [
+            {
+                "type": "new_device",
+                "description": "This device was not observed in the customer's earlier transactions.",
+                "observed_value": "DEV506"
+            }
+        ]
+    },
+    {
+        "case_id": "CASE_TXN0058",
+        "transaction_id": "TXN0058",
+        "customer_id": "CUST105",
+        "triage_score": 2,
+        "triage_reasons": "New device compared with customer history",
+        "evidence_count": 1,
+        "evidence": [
+            {
+                "type": "new_device",
+                "description": "This device was not observed in the customer's earlier transactions.",
+                "observed_value": "DEV506"
+            }
+        ]
+    },
+    {
+        "case_id": "CASE_TXN0038",
+        "transaction_id": "TXN0038",
+        "customer_id": "CUST102",
+        "triage_score": 2,
+        "triage_reasons": "New device compared with customer history",
+        "evidence_count": 1,
+        "evidence": [
+            {
+                "type": "new_device",
+                "description": "This device was not observed in the customer's earlier transactions.",
+                "observed_value": "DEV507"
+            }
+        ]
+    },
+    {
+        "case_id": "CASE_TXN0065",
+        "transaction_id": "TXN0065",
+        "customer_id": "CUST104",
+        "triage_score": 2,
+        "triage_reasons": "New location compared with customer history; Late-night transaction",
+        "evidence_count": 2,
+        "evidence": [
+            {
+                "type": "new_location",
+                "description": "This location was not observed in the customer's earlier transactions.",
+                "observed_value": "Delhi"
+            },
+            {
+                "type": "late_night_activity",
+                "description": "Transaction occurred between midnight and 5 AM.",
+                "observed_value": 1
+            }
+        ]
+    },
+    {
+        "case_id": "CASE_TXN0039",
+        "transaction_id": "TXN0039",
+        "customer_id": "CUST104",
+        "triage_score": 2,
+        "triage_reasons": "New device compared with customer history",
+        "evidence_count": 1,
+        "evidence": [
+            {
+                "type": "new_device",
+                "description": "This device was not observed in the customer's earlier transactions.",
+                "observed_value": "DEV507"
+            }
+        ]
+    },
+    {
+        "case_id": "CASE_TXN0086",
+        "transaction_id": "TXN0086",
+        "customer_id": "CUST110",
+        "triage_score": 2,
+        "triage_reasons": "New device compared with customer history",
+        "evidence_count": 1,
+        "evidence": [
+            {
+                "type": "new_device",
+                "description": "This device was not observed in the customer's earlier transactions.",
+                "observed_value": "DEV503"
+            }
+        ]
+    },
+    {
+        "case_id": "CASE_TXN0057",
+        "transaction_id": "TXN0057",
+        "customer_id": "CUST107",
+        "triage_score": 2,
+        "triage_reasons": "New device compared with customer history",
+        "evidence_count": 1,
+        "evidence": [
+            {
+                "type": "new_device",
+                "description": "This device was not observed in the customer's earlier transactions.",
+                "observed_value": "DEV505"
+            }
+        ]
+    },
+    {
+        "case_id": "CASE_TXN0096",
+        "transaction_id": "TXN0096",
+        "customer_id": "CUST105",
+        "triage_score": 2,
+        "triage_reasons": "New device compared with customer history",
+        "evidence_count": 1,
+        "evidence": [
+            {
+                "type": "new_device",
+                "description": "This device was not observed in the customer's earlier transactions.",
+                "observed_value": "DEV509"
+            }
+        ]
+    },
+    {
+        "case_id": "CASE_TXN0044",
+        "transaction_id": "TXN0044",
+        "customer_id": "CUST103",
+        "triage_score": 0,
+        "triage_reasons": "No configured risk indicators detected",
+        "evidence_count": 0,
+        "evidence": []
+    },
+    {
+        "case_id": "CASE_TXN0025",
+        "transaction_id": "TXN0025",
+        "customer_id": "CUST104",
+        "triage_score": 0,
+        "triage_reasons": "No configured risk indicators detected",
+        "evidence_count": 0,
+        "evidence": []
+    },
+    {
+        "case_id": "CASE_TXN0092",
+        "transaction_id": "TXN0092",
+        "customer_id": "CUST103",
+        "triage_score": 0,
+        "triage_reasons": "No configured risk indicators detected",
+        "evidence_count": 0,
+        "evidence": []
+    },
+    {
+        "case_id": "CASE_TXN0056",
+        "transaction_id": "TXN0056",
+        "customer_id": "CUST107",
+        "triage_score": 0,
+        "triage_reasons": "No configured risk indicators detected",
+        "evidence_count": 0,
+        "evidence": []
+    },
+    {
+        "case_id": "CASE_TXN0026",
+        "transaction_id": "TXN0026",
+        "customer_id": "CUST108",
+        "triage_score": 0,
+        "triage_reasons": "No configured risk indicators detected",
+        "evidence_count": 0,
+        "evidence": []
+    }
+]

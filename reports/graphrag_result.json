@@ -1,0 +1,34 @@
+{
+    "transaction_id": "TXN0022",
+    "graph_context": {
+        "customer": "CUST101",
+        "merchant": "MERCH201",
+        "device": "DEV501"
+    },
+    "similar_evidence": [
+        {
+            "similarity": 0.6052438616752625,
+            "document": {
+                "case_id": "CASE_TXN0024",
+                "transaction_id": "TXN0024",
+                "text": "Case ID: CASE_TXN0024. Transaction ID: TXN0024. Customer ID: CUST109. Risk score: 3. Risk reasons: New device compared with customer history; New location compared with customer history. Evidence: This device was not observed in the customer's earlier transactions. DEV504 This location was not observed in the customer's earlier transactions. Hyderabad"
+            }
+        },
+        {
+            "similarity": 0.6000548005104065,
+            "document": {
+                "case_id": "CASE_TXN0038",
+                "transaction_id": "TXN0038",
+                "text": "Case ID: CASE_TXN0038. Transaction ID: TXN0038. Customer ID: CUST102. Risk score: 2. Risk reasons: New device compared with customer history. Evidence: This device was not observed in the customer's earlier transactions. DEV507"
+            }
+        },
+        {
+            "similarity": 0.5750879645347595,
+            "document": {
+                "case_id": "CASE_TXN0051",
+                "transaction_id": "TXN0051",
+                "text": "Case ID: CASE_TXN0051. Transaction ID: TXN0051. Customer ID: CUST101. Risk score: 2. Risk reasons: New device compared with customer history. Evidence: This device was not observed in the customer's earlier transactions. DEV506"
+            }
+        }
+    ]
+}

@@ -1,0 +1,294 @@
+[
+    {
+        "case_id": "CASE_TXN0022",
+        "status": "completed",
+        "verification": {
+            "valid": true,
+            "errors": []
+        },
+        "root_cause_analysis": {
+            "case_id": "CASE_TXN0022",
+            "possible_causes": [
+                "Transaction may have originated from an unfamiliar device.",
+                "Transaction may have originated from an unfamiliar location."
+            ],
+            "conclusion": "Possible explanations only; further investigation is required."
+        }
+    },
+    {
+        "case_id": "CASE_TXN0037",
+        "status": "completed",
+        "verification": {
+            "valid": true,
+            "errors": []
+        },
+        "root_cause_analysis": {
+            "case_id": "CASE_TXN0037",
+            "possible_causes": [
+                "Transaction may have originated from an unfamiliar device.",
+                "Transaction may have originated from an unfamiliar location."
+            ],
+            "conclusion": "Possible explanations only; further investigation is required."
+        }
+    },
+    {
+        "case_id": "CASE_TXN0014",
+        "status": "completed",
+        "verification": {
+            "valid": true,
+            "errors": []
+        },
+        "root_cause_analysis": {
+            "case_id": "CASE_TXN0014",
+            "possible_causes": [
+                "Transaction may have originated from an unfamiliar device.",
+                "Transaction may have originated from an unfamiliar location."
+            ],
+            "conclusion": "Possible explanations only; further investigation is required."
+        }
+    },
+    {
+        "case_id": "CASE_TXN0024",
+        "status": "completed",
+        "verification": {
+            "valid": true,
+            "errors": []
+        },
+        "root_cause_analysis": {
+            "case_id": "CASE_TXN0024",
+            "possible_causes": [
+                "Transaction may have originated from an unfamiliar device.",
+                "Transaction may have originated from an unfamiliar location."
+            ],
+            "conclusion": "Possible explanations only; further investigation is required."
+        }
+    },
+    {
+        "case_id": "CASE_TXN0071",
+        "status": "completed",
+        "verification": {
+            "valid": true,
+            "errors": []
+        },
+        "root_cause_analysis": {
+            "case_id": "CASE_TXN0071",
+            "possible_causes": [
+                "Transaction may have originated from an unfamiliar device.",
+                "Transaction occurred during late-night hours."
+            ],
+            "conclusion": "Possible explanations only; further investigation is required."
+        }
+    },
+    {
+        "case_id": "CASE_TXN0075",
+        "status": "completed",
+        "verification": {
+            "valid": true,
+            "errors": []
+        },
+        "root_cause_analysis": {
+            "case_id": "CASE_TXN0075",
+            "possible_causes": [
+                "Transaction may have originated from an unfamiliar device.",
+                "Transaction occurred during late-night hours."
+            ],
+            "conclusion": "Possible explanations only; further investigation is required."
+        }
+    },
+    {
+        "case_id": "CASE_TXN0051",
+        "status": "completed",
+        "verification": {
+            "valid": true,
+            "errors": []
+        },
+        "root_cause_analysis": {
+            "case_id": "CASE_TXN0051",
+            "possible_causes": [
+                "Transaction may have originated from an unfamiliar device."
+            ],
+            "conclusion": "Possible explanations only; further investigation is required."
+        }
+    },
+    {
+        "case_id": "CASE_TXN0058",
+        "status": "completed",
+        "verification": {
+            "valid": true,
+            "errors": []
+        },
+        "root_cause_analysis": {
+            "case_id": "CASE_TXN0058",
+            "possible_causes": [
+                "Transaction may have originated from an unfamiliar device."
+            ],
+            "conclusion": "Possible explanations only; further investigation is required."
+        }
+    },
+    {
+        "case_id": "CASE_TXN0038",
+        "status": "completed",
+        "verification": {
+            "valid": true,
+            "errors": []
+        },
+        "root_cause_analysis": {
+            "case_id": "CASE_TXN0038",
+            "possible_causes": [
+                "Transaction may have originated from an unfamiliar device."
+            ],
+            "conclusion": "Possible explanations only; further investigation is required."
+        }
+    },
+    {
+        "case_id": "CASE_TXN0065",
+        "status": "completed",
+        "verification": {
+            "valid": true,
+            "errors": []
+        },
+        "root_cause_analysis": {
+            "case_id": "CASE_TXN0065",
+            "possible_causes": [
+                "Transaction may have originated from an unfamiliar location.",
+                "Transaction occurred during late-night hours."
+            ],
+            "conclusion": "Possible explanations only; further investigation is required."
+        }
+    },
+    {
+        "case_id": "CASE_TXN0039",
+        "status": "completed",
+        "verification": {
+            "valid": true,
+            "errors": []
+        },
+        "root_cause_analysis": {
+            "case_id": "CASE_TXN0039",
+            "possible_causes": [
+                "Transaction may have originated from an unfamiliar device."
+            ],
+            "conclusion": "Possible explanations only; further investigation is required."
+        }
+    },
+    {
+        "case_id": "CASE_TXN0086",
+        "status": "completed",
+        "verification": {
+            "valid": true,
+            "errors": []
+        },
+        "root_cause_analysis": {
+            "case_id": "CASE_TXN0086",
+            "possible_causes": [
+                "Transaction may have originated from an unfamiliar device."
+            ],
+            "conclusion": "Possible explanations only; further investigation is required."
+        }
+    },
+    {
+        "case_id": "CASE_TXN0057",
+        "status": "completed",
+        "verification": {
+            "valid": true,
+            "errors": []
+        },
+        "root_cause_analysis": {
+            "case_id": "CASE_TXN0057",
+            "possible_causes": [
+                "Transaction may have originated from an unfamiliar device."
+            ],
+            "conclusion": "Possible explanations only; further investigation is required."
+        }
+    },
+    {
+        "case_id": "CASE_TXN0096",
+        "status": "completed",
+        "verification": {
+            "valid": true,
+            "errors": []
+        },
+        "root_cause_analysis": {
+            "case_id": "CASE_TXN0096",
+            "possible_causes": [
+                "Transaction may have originated from an unfamiliar device."
+            ],
+            "conclusion": "Possible explanations only; further investigation is required."
+        }
+    },
+    {
+        "case_id": "CASE_TXN0044",
+        "status": "completed",
+        "verification": {
+            "valid": true,
+            "errors": []
+        },
+        "root_cause_analysis": {
+            "case_id": "CASE_TXN0044",
+            "possible_causes": [
+                "No configured root-cause indicators were identified."
+            ],
+            "conclusion": "Possible explanations only; further investigation is required."
+        }
+    },
+    {
+        "case_id": "CASE_TXN0025",
+        "status": "completed",
+        "verification": {
+            "valid": true,
+            "errors": []
+        },
+        "root_cause_analysis": {
+            "case_id": "CASE_TXN0025",
+            "possible_causes": [
+                "No configured root-cause indicators were identified."
+            ],
+            "conclusion": "Possible explanations only; further investigation is required."
+        }
+    },
+    {
+        "case_id": "CASE_TXN0092",
+        "status": "completed",
+        "verification": {
+            "valid": true,
+            "errors": []
+        },
+        "root_cause_analysis": {
+            "case_id": "CASE_TXN0092",
+            "possible_causes": [
+                "No configured root-cause indicators were identified."
+            ],
+            "conclusion": "Possible explanations only; further investigation is required."
+        }
+    },
+    {
+        "case_id": "CASE_TXN0056",
+        "status": "completed",
+        "verification": {
+            "valid": true,
+            "errors": []
+        },
+        "root_cause_analysis": {
+            "case_id": "CASE_TXN0056",
+            "possible_causes": [
+                "No configured root-cause indicators were identified."
+            ],
+            "conclusion": "Possible explanations only; further investigation is required."
+        }
+    },
+    {
+        "case_id": "CASE_TXN0026",
+        "status": "completed",
+        "verification": {
+            "valid": true,
+            "errors": []
+        },
+        "root_cause_analysis": {
+            "case_id": "CASE_TXN0026",
+            "possible_causes": [
+                "No configured root-cause indicators were identified."
+            ],
+            "conclusion": "Possible explanations only; further investigation is required."
+        }
+    }
+]

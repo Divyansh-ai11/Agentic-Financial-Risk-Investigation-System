@@ -1,0 +1,97 @@
+[
+    {
+        "case_id": "CASE_TXN0022",
+        "transaction_id": "TXN0022",
+        "text": "Case ID: CASE_TXN0022. Transaction ID: TXN0022. Customer ID: CUST101. Risk score: 3. Risk reasons: New device compared with customer history; New location compared with customer history. Evidence: This device was not observed in the customer's earlier transactions. DEV501 This location was not observed in the customer's earlier transactions. Delhi"
+    },
+    {
+        "case_id": "CASE_TXN0037",
+        "transaction_id": "TXN0037",
+        "text": "Case ID: CASE_TXN0037. Transaction ID: TXN0037. Customer ID: CUST101. Risk score: 3. Risk reasons: New device compared with customer history; New location compared with customer history. Evidence: This device was not observed in the customer's earlier transactions. DEV503 This location was not observed in the customer's earlier transactions. Pune"
+    },
+    {
+        "case_id": "CASE_TXN0014",
+        "transaction_id": "TXN0014",
+        "text": "Case ID: CASE_TXN0014. Transaction ID: TXN0014. Customer ID: CUST103. Risk score: 3. Risk reasons: New device compared with customer history; New location compared with customer history. Evidence: This device was not observed in the customer's earlier transactions. DEV510 This location was not observed in the customer's earlier transactions. Bangalore"
+    },
+    {
+        "case_id": "CASE_TXN0024",
+        "transaction_id": "TXN0024",
+        "text": "Case ID: CASE_TXN0024. Transaction ID: TXN0024. Customer ID: CUST109. Risk score: 3. Risk reasons: New device compared with customer history; New location compared with customer history. Evidence: This device was not observed in the customer's earlier transactions. DEV504 This location was not observed in the customer's earlier transactions. Hyderabad"
+    },
+    {
+        "case_id": "CASE_TXN0071",
+        "transaction_id": "TXN0071",
+        "text": "Case ID: CASE_TXN0071. Transaction ID: TXN0071. Customer ID: CUST109. Risk score: 3. Risk reasons: New device compared with customer history; Late-night transaction. Evidence: This device was not observed in the customer's earlier transactions. DEV509 Transaction occurred between midnight and 5 AM. 2"
+    },
+    {
+        "case_id": "CASE_TXN0075",
+        "transaction_id": "TXN0075",
+        "text": "Case ID: CASE_TXN0075. Transaction ID: TXN0075. Customer ID: CUST107. Risk score: 3. Risk reasons: New device compared with customer history; Late-night transaction. Evidence: This device was not observed in the customer's earlier transactions. DEV507 Transaction occurred between midnight and 5 AM. 3"
+    },
+    {
+        "case_id": "CASE_TXN0051",
+        "transaction_id": "TXN0051",
+        "text": "Case ID: CASE_TXN0051. Transaction ID: TXN0051. Customer ID: CUST101. Risk score: 2. Risk reasons: New device compared with customer history. Evidence: This device was not observed in the customer's earlier transactions. DEV506"
+    },
+    {
+        "case_id": "CASE_TXN0058",
+        "transaction_id": "TXN0058",
+        "text": "Case ID: CASE_TXN0058. Transaction ID: TXN0058. Customer ID: CUST105. Risk score: 2. Risk reasons: New device compared with customer history. Evidence: This device was not observed in the customer's earlier transactions. DEV506"
+    },
+    {
+        "case_id": "CASE_TXN0038",
+        "transaction_id": "TXN0038",
+        "text": "Case ID: CASE_TXN0038. Transaction ID: TXN0038. Customer ID: CUST102. Risk score: 2. Risk reasons: New device compared with customer history. Evidence: This device was not observed in the customer's earlier transactions. DEV507"
+    },
+    {
+        "case_id": "CASE_TXN0065",
+        "transaction_id": "TXN0065",
+        "text": "Case ID: CASE_TXN0065. Transaction ID: TXN0065. Customer ID: CUST104. Risk score: 2. Risk reasons: New location compared with customer history; Late-night transaction. Evidence: This location was not observed in the customer's earlier transactions. Delhi Transaction occurred between midnight and 5 AM. 1"
+    },
+    {
+        "case_id": "CASE_TXN0039",
+        "transaction_id": "TXN0039",
+        "text": "Case ID: CASE_TXN0039. Transaction ID: TXN0039. Customer ID: CUST104. Risk score: 2. Risk reasons: New device compared with customer history. Evidence: This device was not observed in the customer's earlier transactions. DEV507"
+    },
+    {
+        "case_id": "CASE_TXN0086",
+        "transaction_id": "TXN0086",
+        "text": "Case ID: CASE_TXN0086. Transaction ID: TXN0086. Customer ID: CUST110. Risk score: 2. Risk reasons: New device compared with customer history. Evidence: This device was not observed in the customer's earlier transactions. DEV503"
+    },
+    {
+        "case_id": "CASE_TXN0057",
+        "transaction_id": "TXN0057",
+        "text": "Case ID: CASE_TXN0057. Transaction ID: TXN0057. Customer ID: CUST107. Risk score: 2. Risk reasons: New device compared with customer history. Evidence: This device was not observed in the customer's earlier transactions. DEV505"
+    },
+    {
+        "case_id": "CASE_TXN0096",
+        "transaction_id": "TXN0096",
+        "text": "Case ID: CASE_TXN0096. Transaction ID: TXN0096. Customer ID: CUST105. Risk score: 2. Risk reasons: New device compared with customer history. Evidence: This device was not observed in the customer's earlier transactions. DEV509"
+    },
+    {
+        "case_id": "CASE_TXN0044",
+        "transaction_id": "TXN0044",
+        "text": "Case ID: CASE_TXN0044. Transaction ID: TXN0044. Customer ID: CUST103. Risk score: 0. Risk reasons: No configured risk indicators detected. Evidence: "
+    },
+    {
+        "case_id": "CASE_TXN0025",
+        "transaction_id": "TXN0025",
+        "text": "Case ID: CASE_TXN0025. Transaction ID: TXN0025. Customer ID: CUST104. Risk score: 0. Risk reasons: No configured risk indicators detected. Evidence: "
+    },
+    {
+        "case_id": "CASE_TXN0092",
+        "transaction_id": "TXN0092",
+        "text": "Case ID: CASE_TXN0092. Transaction ID: TXN0092. Customer ID: CUST103. Risk score: 0. Risk reasons: No configured risk indicators detected. Evidence: "
+    },
+    {
+        "case_id": "CASE_TXN0056",
+        "transaction_id": "TXN0056",
+        "text": "Case ID: CASE_TXN0056. Transaction ID: TXN0056. Customer ID: CUST107. Risk score: 0. Risk reasons: No configured risk indicators detected. Evidence: "
+    },
+    {
+        "case_id": "CASE_TXN0026",
+        "transaction_id": "TXN0026",
+        "text": "Case ID: CASE_TXN0026. Transaction ID: TXN0026. Customer ID: CUST108. Risk score: 0. Risk reasons: No configured risk indicators detected. Evidence: "
+    }
+]
